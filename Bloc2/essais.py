@@ -23,3 +23,4 @@ if note>=0 and note >=20:
     print("admis")
 else:
     print("non admis")
+    
